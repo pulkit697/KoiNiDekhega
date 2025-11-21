@@ -75,7 +75,7 @@ class AppTheme {
           color: textPrimary,
         ),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: backgroundCard,
         elevation: 2,
         shape: RoundedRectangleBorder(

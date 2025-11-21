@@ -41,7 +41,7 @@ class TeacherProvider with ChangeNotifier {
       if (query.docs.isNotEmpty) {
         _timetable = TimetableModel.fromMap({
           'id': query.docs.first.id,
-          ...query.docs.first.data(),
+          ...query.docs.first.data() as Map<String, dynamic>,
         });
       }
     } catch (e) {
@@ -64,7 +64,7 @@ class TeacherProvider with ChangeNotifier {
       if (snapshot.docs.isNotEmpty) {
         return TimetableModel.fromMap({
           'id': snapshot.docs.first.id,
-          ...snapshot.docs.first.data(),
+          ...snapshot.docs.first.data() as Map<String, dynamic>,
         });
       }
       return null;
@@ -184,7 +184,7 @@ class TeacherProvider with ChangeNotifier {
       _assignments = query.docs
           .map((doc) => AssignmentModel.fromMap({
                 'id': doc.id,
-                ...doc.data(),
+                ...doc.data() as Map<String, dynamic>,
               }))
           .toList();
       notifyListeners();

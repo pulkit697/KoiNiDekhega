@@ -41,7 +41,7 @@ class _StudentDashboardState extends State<StudentDashboard> {
       if (studentDoc.exists) {
         final student = StudentModel.fromMap({
           'id': studentDoc.id,
-          ...studentDoc.data()!,
+          ...studentDoc.data() as Map<String, dynamic>,
         });
         studentProvider.setStudent(student);
       }
@@ -83,15 +83,15 @@ class _StudentDashboardState extends State<StudentDashboard> {
         onDestinationSelected: (index) {
           setState(() => _selectedIndex = index);
         },
-        destinations: const [
+        destinations: [
           NavigationDestination(
             icon: Icon(Icons.calendar_today_outlined),
             selectedIcon: Icon(Icons.calendar_today),
             label: 'Timetable',
           ),
           NavigationDestination(
-            icon: Icon(Icons.person_check_outlined),
-            selectedIcon: Icon(Icons.person_check),
+            icon: Icon(Icons.check_circle_outline),
+            selectedIcon: Icon(Icons.check_circle),
             label: 'Attendance',
           ),
           NavigationDestination(

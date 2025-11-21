@@ -67,15 +67,15 @@ class _TeacherDashboardState extends State<TeacherDashboard> {
         onDestinationSelected: (index) {
           setState(() => _selectedIndex = index);
         },
-        destinations: const [
+        destinations: [
           NavigationDestination(
             icon: Icon(Icons.today_outlined),
             selectedIcon: Icon(Icons.today),
             label: 'Schedule',
           ),
           NavigationDestination(
-            icon: Icon(Icons.person_check_outlined),
-            selectedIcon: Icon(Icons.person_check),
+            icon: Icon(Icons.check_circle_outline),
+            selectedIcon: Icon(Icons.check_circle),
             label: 'Attendance',
           ),
           NavigationDestination(

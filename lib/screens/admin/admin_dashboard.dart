@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 import '../../theme/app_theme.dart';
 import '../../providers/admin_provider.dart';
 import '../../providers/auth_provider.dart';
+import '../login_screen.dart';
 import 'institution_setup_screen.dart';
 import 'invite_links_screen.dart';
 import 'timetable_management_screen.dart';

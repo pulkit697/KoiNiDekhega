@@ -26,7 +26,7 @@ class AdminProvider with ChangeNotifier {
       if (query.docs.isNotEmpty) {
         _institution = InstitutionModel.fromMap({
           'id': query.docs.first.id,
-          ...query.docs.first.data(),
+          ...query.docs.first.data() as Map<String, dynamic>,
         });
       }
     } catch (e) {
@@ -86,7 +86,7 @@ class AdminProvider with ChangeNotifier {
       _teachers = query.docs
           .map((doc) => TeacherModel.fromMap({
                 'id': doc.id,
-                ...doc.data(),
+                ...doc.data() as Map<String, dynamic>,
               }))
           .toList();
       notifyListeners();
